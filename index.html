@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>W-Assis · Post a post dez/jan para aprovação</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--card:#141414;--ink:#f5f5f5;--mute:#a8a8a8;--dim:#7a7a7a;--line:#2a2a2a;--ok:#3c7a45;--aj:#e0e0e0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+em{font-style:italic}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+header.hero{padding:clamp(32px,5vw,64px) 0 32px;border-bottom:1px solid var(--line)}
+.hero img{width:170px;display:block;margin-bottom:28px}
+.hero h1{font-size:clamp(34px,5vw,60px)}
+.hero p{color:var(--mute);max-width:720px;margin:16px 0 0}
+.apb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-top:28px;max-width:900px}
+.apb label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+input[type=text],textarea{font:16px Montserrat,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;width:100%}
+.cont{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--mute)}.cont b{font:600 26px 'Playfair Display',serif;color:var(--ink);margin-right:5px}
+.post{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;padding:40px 0;border-bottom:1px solid var(--line)}
+.date b{display:block;font:400 46px/1 'Playfair Display',serif}
+.date span{color:var(--dim);font-size:14px;text-transform:capitalize}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--mute)}
+.chip{border:1px solid var(--ink);border-radius:99px;padding:2px 12px;font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.chip.f{background:var(--ink);color:var(--bg)}
+.post h2{font-size:clamp(26px,3vw,36px);margin:12px 0 18px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.strip figure{margin:0;flex:none;scroll-snap-align:start}
+.strip video{display:block;border-radius:10px;background:#000;height:min(480px,72vh);width:auto}
+.car video{aspect-ratio:4/5}.reel video{aspect-ratio:9/16}
+figcaption{font-size:12px;color:var(--dim);margin-top:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:20px}
+.cap{white-space:pre-line;color:var(--mute);font-size:15px}
+.tags{font-size:14px;margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:12px;font-size:13px}
+.row a{color:var(--ink)}
+.btn,.op{font:600 14px Montserrat;border-radius:99px;min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.w{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;align-content:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.ap h3{font-size:20px;flex-basis:100%;margin-bottom:4px}
+.op.ok[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.op.aj[aria-pressed=true]{background:var(--aj);border-color:var(--aj);color:#0a0a0a}
+.ap textarea{min-height:96px;resize:vertical;flex-basis:100%}
+.sv{font-size:12px;color:var(--dim);flex-basis:100%}
+.st-aprovado .ap{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok)}
+.st-ajustar .ap{border-color:var(--aj);box-shadow:0 0 0 1px var(--aj)}
+#respostas{padding:48px 0}
+#respostas h2{font-size:clamp(26px,3vw,36px)}
+#txtResp{min-height:220px;margin:14px 0;display:block}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+footer{font-size:13px;color:var(--dim);text-align:center;padding:28px 16px 48px}
+@media(max-width:820px){.post{grid-template-columns:1fr;gap:6px}.date b{display:inline;font-size:36px;margin-right:8px}.cols,.apb{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <img src="logo.png" alt="W-Assis · Agência de Talentos">
+ <h1>Post a post de <em>dezembro e janeiro</em></h1>
+ <p>Um post por dia no Instagram e no TikTok: carrossel em motion às 12h e Reels às 18h. Assista cada post e toque em <b>Aprovado</b> ou em <b>Ajustar</b>; no Ajustar, escreva o que quer mudar. As respostas ficam salvas e a NEXA vê na hora. Nada é programado antes da aprovação.</p>
+ <div class="apb">
+  <label>Seu nome<input type="text" id="nome" autocomplete="name" placeholder="Quem está aprovando"></label>
+  <div class="cont" id="cont" aria-live="polite"></div>
+ </div>
+</div></header>
+
+<main class="wrap" id="lista"></main>
+
+<section id="respostas"><div class="wrap" style="max-width:820px">
+ <h2>Resumo das respostas</h2>
+ <p style="color:var(--mute);margin:8px 0 0">Ele se atualiza sozinho. Se preferir, copie e mande no WhatsApp da NEXA.</p>
+ <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
+ <button class="btn" id="btnResp">Copiar resumo</button>
+</div></section>
+<footer>NEXA · W-Assis Agência de Talentos · os vídeos do site estão em resolução reduzida; os originais em 1080p ficam com a NEXA para programar.</footer>
+
+<script>
+const POSTS=[{"id": "C1", "num": "01", "data": "22/12", "dia": "terça", "hora": "12h", "tipo": "Carrossel em motion", "titulo": "Retrospectiva 1/3: como 2026 começou", "legenda": "2026 começou assim na W-Assis: seletivas, primeiras aulas e muitos rostos novos no casting.\n\nEsta é a parte 1 da nossa retrospectiva. A parte 2 sai na quinta.\n\nComenta em que mês você conheceu a W-Assis.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["C1_01.mp4", "C1_02.mp4", "C1_03.mp4", "C1_04.mp4", "C1_05.mp4", "C1_06.mp4"], "tiktok": "C1_tiktok.mp4"}, {"id": "R1", "num": "02", "data": "23/12", "dia": "quarta", "hora": "18h", "tipo": "Reels", "titulo": "Corte do desfile de crochê", "legenda": "Talento chama atenção. Preparação sustenta. Desfile Expo Crochê Uberaba com os talentos da W-Assis.\n\nSalva e manda para quem está começando.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["R1.mp4"], "tiktok": "R1.mp4"}, {"id": "C2", "num": "03", "data": "24/12", "dia": "quinta", "hora": "12h", "tipo": "Carrossel em motion", "titulo": "Retrospectiva 2/3: os palcos de 2026", "legenda": "Os palcos de 2026. Cada passada desses desfiles teve treino antes.\n\nParte 2 da retrospectiva. A parte 3 sai no sábado.\n\nMarca alguém que estava em um desses palcos.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["C2_01.mp4", "C2_02.mp4", "C2_03.mp4", "C2_04.mp4", "C2_05.mp4", "C2_06.mp4", "C2_07.mp4"], "tiktok": "C2_tiktok.mp4"}, {"id": "R2", "num": "04", "data": "25/12", "dia": "sexta", "hora": "18h", "tipo": "Reels", "titulo": "Fashion movie na chuva", "legenda": "Nem a chuva parou esse time. Quem se prepara não espera o dia perfeito. Feliz Natal da família W-Assis.\n\nMarca quem desfilaria nessa chuva com você.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["R2.mp4"], "tiktok": "R2.mp4"}, {"id": "C3", "num": "05", "data": "26/12", "dia": "sábado", "hora": "12h", "tipo": "Carrossel em motion", "titulo": "Retrospectiva 3/3: o que 2026 ensinou", "legenda": "O que 2026 ensinou: preparação vem antes da oportunidade. Ninguém promete fama. O “não” faz parte. E câmera se treina.\n\nParte 3 da retrospectiva.\n\nSalva e relê no fim de 2027.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["C3_01.mp4", "C3_02.mp4", "C3_03.mp4", "C3_04.mp4", "C3_05.mp4", "C3_06.mp4", "C3_07.mp4"], "tiktok": "C3_tiktok.mp4"}, {"id": "R3", "num": "06", "data": "27/12", "dia": "domingo", "hora": "18h", "tipo": "Reels", "titulo": "Um sábado de treinamento", "legenda": "Preparação não aparece no feed. Mas aparece em cada passada. Um sábado de treinamento na W-Assis.\n\nComenta EU se você queria estar nesse sábado.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["R3.mp4"], "tiktok": "R3.mp4"}, {"id": "R4", "num": "07", "data": "28/12", "dia": "segunda", "hora": "18h", "tipo": "Reels", "titulo": "Desfile completo: crochê", "legenda": "Desfile completo Expo Crochê Uberaba. Cada passada aqui teve treino antes. Qual look é o seu?\n\nComenta o número do look.", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["R4.mp4"], "tiktok": "R4.mp4"}, {"id": "C4", "num": "08", "data": "29/12", "dia": "terça", "hora": "12h", "tipo": "Carrossel em motion", "titulo": "O mercado mudou 1/3: antigamente bastava beleza?", "legenda": "Antigamente bastava beleza? Nunca bastou, mas o caminho era outro. Hoje a marca vê o seu perfil antes de ver você.\n\nParte 1 de 3. A parte 2 sai na quinta.\n\nComenta ANTES ou HOJE: qual era mais difícil?", "tags": "#wassis #agenciademodelos #assessoriaartistica #modelo #uberaba", "midias": ["C4_01.mp4", "C4_02.mp4", "C4_03.mp4", "C4_04.mp4", "C4_05.mp4", "C4_06.mp4"], "tiktok": "C4_tiktok.mp4"}];
+const A={pagina:"wassis-dez-jan-2026",sb:"https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes",key:"sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7"};
+const R="?r=2212a";
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$('lista').innerHTML=POSTS.map(p=>{const car=p.tipo!=='Reels';
+ const fig=p.midias.map((m,j)=>`<figure><video controls playsinline preload="none" poster="v/${m.replace('.mp4','.jpg')}" src="v/${m}${R}" aria-label="${esc(p.id+(car?' lâmina '+(j+1):''))}"></video>${car?`<figcaption>Lâmina ${j+1}</figcaption>`:''}</figure>`).join('');
+ return `<article class="post" id="${p.id}"><div class="date"><b>${p.data}</b><span>${p.dia}</span></div><div>
+ <div class="meta"><span class="chip f">${p.hora}</span><span class="chip">${p.tipo}</span><span>${p.id}${car?' · '+p.midias.length+' lâminas · arraste para o lado':''}</span></div>
+ <h2>${esc(p.titulo)}</h2>
+ <div class="strip ${car?'car':'reel'}">${fig}</div>
+ <div class="cols"><div><div class="cap">${esc(p.legenda)}</div><div class="tags">${esc(p.tags)}</div>
+  <div class="row"><button class="btn w" data-copy="${p.id}">Copiar legenda</button>${car?`<a href="v/${p.tiktok}${R}" target="_blank">Ver versão TikTok</a>`:''}</div></div>
+  <div class="ap" data-id="${p.id}"><h3>Sua aprovação</h3><button class="op ok" aria-pressed="false">✓ Aprovado</button><button class="op aj" aria-pressed="false">Ajustar</button><span class="sv"></span><textarea hidden placeholder="O que você quer mudar? Se puder, diga a lâmina ou o segundo do vídeo." aria-label="Ajuste para ${p.id}"></textarea></div>
+ </div></div></article>`}).join('');
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const p=POSTS.find(x=>x.id===b.dataset.copy);
+ try{await navigator.clipboard.writeText(p.legenda+'\n\n'+p.tags);b.textContent='Copiado ✓'}catch(_){b.textContent='Selecione e copie'}setTimeout(()=>b.textContent='Copiar legenda',1600)});
+/* aprovação (GitHub Pages + Supabase, mesmo protocolo dos outros clientes NEXA) */
+const H={apikey:A.key,'Content-Type':'application/json'},LS='aprov-'+A.pagina;
+let est={};try{est=JSON.parse(localStorage.getItem(LS)||'{}')}catch(_){}
+const quem={},tm={};
+try{$('nome').value=localStorage.getItem(LS+'-nome')||''}catch(_){}
+$('nome').addEventListener('input',()=>{try{localStorage.setItem(LS+'-nome',$('nome').value.trim())}catch(_){}});
+const nome=()=>$('nome').value.trim();
+const quando=iso=>{try{const d=new Date(iso);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(_){return ''}};
+const rot=v=>v&&(v.status||v.nota)?'Salvo'+(v.nome?' por '+v.nome:'')+' · '+quando(v.atualizado):'';
+const box=id=>document.querySelector(`.ap[data-id="${id}"]`);
+const pinta=id=>{const b=box(id);if(!b)return;const s=(est[id]||{}).status||'';b.querySelector('.ok').setAttribute('aria-pressed',s==='aprovado');b.querySelector('.aj').setAttribute('aria-pressed',s==='ajustar');const c=b.closest('.post');c.classList.toggle('st-aprovado',s==='aprovado');c.classList.toggle('st-ajustar',s==='ajustar');const ta=b.querySelector('textarea');ta.hidden=s!=='ajustar';if(document.activeElement!==ta)ta.value=(est[id]||{}).nota||''};
+const sv=(id,t)=>{const b=box(id);if(b)b.querySelector('.sv').textContent=t};
+const resumo=()=>{let ok=0,aj=0;POSTS.forEach(p=>{const s=(est[p.id]||{}).status;if(s==='aprovado')ok++;else if(s==='ajustar')aj++});
+ $('cont').innerHTML=[[POSTS.length,'posts'],[ok,'aprovados'],[aj,'para ajustar'],[POSTS.length-ok-aj,'sem resposta']].map(([n,l])=>`<span><b>${n}</b>${l}</span>`).join('');
+ const L=['W-Assis · aprovação do post a post dez/jan',''],ap=POSTS.filter(p=>(est[p.id]||{}).status==='aprovado'),a2=POSTS.filter(p=>(est[p.id]||{}).status==='ajustar'),pe=POSTS.filter(p=>!(est[p.id]||{}).status);
+ L.push('APROVADOS ('+ap.length+'): '+(ap.map(p=>p.id+' ('+p.data+')').join(', ')||'nenhum'),'','AJUSTES ('+a2.length+'):');a2.forEach(p=>L.push('• '+p.id+' '+p.data+' '+p.titulo+': '+(((est[p.id]||{}).nota||'').trim()||'sem detalhe')));
+ if(pe.length)L.push('','SEM RESPOSTA ('+pe.length+'): '+pe.map(p=>p.id).join(', '));$('txtResp').value=L.join('\n')};
+const salva=id=>{try{localStorage.setItem(LS,JSON.stringify(est))}catch(_){}resumo();clearTimeout(tm[id]);sv(id,'Salvando…');
+ tm[id]=setTimeout(async()=>{const st=est[id]||{};try{const r=await fetch(A.sb+'?on_conflict=pagina,post_id',{method:'POST',headers:Object.assign({},H,{Prefer:'resolution=merge-duplicates,return=representation'}),body:JSON.stringify({pagina:A.pagina,post_id:id,status:st.status||'',nota:st.nota||'',nome:nome()})});if(!r.ok)throw 0;const j=await r.json();if(j[0])quem[id]=j[0];sv(id,'Salvo ✓ '+(quem[id]?quando(quem[id].atualizado):''))}catch(_){sv(id,'Não salvou: verifique a internet e toque de novo')}delete tm[id]},700)};
+const carrega=async()=>{try{const r=await fetch(A.sb+'?pagina=eq.'+encodeURIComponent(A.pagina)+'&select=post_id,status,nota,nome,atualizado',{headers:H,cache:'no-store'});if(!r.ok)return;const rows=await r.json();
+ rows.forEach(v=>{quem[v.post_id]=v;if(tm[v.post_id])return;const b=box(v.post_id);if(b&&b.contains(document.activeElement))return;est[v.post_id]={status:v.status||'',nota:v.nota||''};pinta(v.post_id);sv(v.post_id,rot(v))});
+ try{localStorage.setItem(LS,JSON.stringify(est))}catch(_){}resumo()}catch(_){}};
+document.querySelectorAll('.ap').forEach(b=>{const id=b.dataset.id;
+ b.querySelector('.ok').addEventListener('click',()=>{const e=est[id]||{};est[id]={status:e.status==='aprovado'?'':'aprovado',nota:e.nota||''};pinta(id);salva(id)});
+ b.querySelector('.aj').addEventListener('click',()=>{const e=est[id]||{};est[id]={status:e.status==='ajustar'?'':'ajustar',nota:e.nota||''};pinta(id);salva(id);if(est[id].status==='ajustar')b.querySelector('textarea').focus()});
+ b.querySelector('textarea').addEventListener('input',e=>{est[id]=Object.assign({},est[id],{nota:e.target.value});salva(id)});
+ pinta(id)});
+$('btnResp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('txtResp').value);$('btnResp').textContent='Copiado ✓'}catch(_){$('txtResp').select()}setTimeout(()=>$('btnResp').textContent='Copiar resumo',1800)});
+resumo();carrega();setInterval(carrega,20000);
+</script>
+</body>
+</html>
